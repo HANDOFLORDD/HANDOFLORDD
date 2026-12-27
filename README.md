@@ -44,7 +44,7 @@
       </a><br />
       <sub><b>Native Stremio Addon Client</b></sub><br /><br />
       <a href="https://github.com/HANDOFLORDD/rustystreams/releases"><img src="https://img.shields.io/github/downloads/HANDOFLORDD/rustystreams/total?color=0ea5e9&label=Downloads&style=flat-square" alt="RustyStreams downloads" /></a><br /><br />
-      Pure Rust + Slint (Skia GL) + lazy <code>libmpv</code> · <b>3–4× faster launch</b> (~0.2s) · <b>~92% less idle RAM</b> · Zero login wall · 1-click offline Stremio migration · Anime4K &amp; OLED UI.<br /><br />
+      Pure Rust + Slint (Skia GL) + lazy <code>libmpv</code> · <b>~100–155 MB</b> during 1080p playback (~4–6× less than Stremio) · <b>17 ms</b> mpv init · Zero login · 1-click offline Stremio migration &amp; OLED UI.<br /><br />
       <a href="https://github.com/HANDOFLORDD/rustystreams">GitHub</a> · <a href="https://rustyard.store/apps/rustystreams/">Rustyard</a>
     </td>
   </tr>
